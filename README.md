@@ -1,4 +1,4 @@
-# PortalBerita — Tugas Pra-UAS Framework Programming
+﻿# PortalBerita â€” Tugas Pra-UAS Framework Programming
 
 Aplikasi blog berita Laravel + Tailwind CSS + FlyonUI + Alpine.js.
 Mencakup Pertemuan 11 (login admin), Pertemuan 12 (CRUD kategori & berita),
@@ -44,4 +44,5 @@ Akun admin: `admin@portalberita.test` / `password`
 ## Jawaban tugas
 
 Jawaban pertanyaan Pertemuan 12 & 13 (termasuk screenshot) ada di
-`docs/Tugas-Pra-UAS-Modul-12-13.pdf`.
+`docs/Tugas-Pra-UAS-23210035.pdf`.
+
