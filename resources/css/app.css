@@ -1,0 +1,14 @@
+@import "tailwindcss";
+@import "flyonui/variants.css";
+
+@plugin "flyonui" {
+  themes: light --default;
+}
+
+@source "../../app/**/*.php";
+@source "../views/**/*.blade.php";
+@source "../js/**/*.js";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+}
