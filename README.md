@@ -40,9 +40,11 @@ Akun admin: `admin@portalberita.test` / `password`
 | Layout & tampilan | `resources/views/{layouts,front,admin,components}/` |
 | Slider Alpine.js | `resources/views/front/home.blade.php` |
 | Seeder data contoh | `database/seeders/` |
+| Database MySQL (skema + data) | `database/portal_berita.sql` |
 
 ## Jawaban tugas
 
 Jawaban pertanyaan Pertemuan 12 & 13 (termasuk screenshot) ada di
 `docs/Tugas-Pra-UAS-23210035.pdf`.
+
 
